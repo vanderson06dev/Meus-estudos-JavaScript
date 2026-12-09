@@ -20,7 +20,11 @@ Meu objetivo é me tornar um desenvolvedor Full Stack, construindo uma base sól
 
 ## 💻 Projetos
 
-Aqui compartilho meus exercícios e projetos práticos, registrando minha evolução como desenvolvedor.
+Neste repositório estão reunidos projetos e exercícios desenvolvidos durante meus estudos, incluindo:
 
----
-Em constante aprendizado e evolução.
+- Exercícios de lógica de programação.
+- Projetos utilizando JavaScript puro.
+- Aplicações com armazenamento de dados.
+- Jogos e projetos práticos.
+
+Cada atividade representa uma etapa do meu aprendizado e desenvolvimento.
