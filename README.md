@@ -1,5 +1,3 @@
-
-
 # Meus estudos em JavaScript 🚀
 
 Olá! Meu nome é Vanderson e sou estudante de Ciência da Computação.
