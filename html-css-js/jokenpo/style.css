@@ -1,0 +1,72 @@
+body {
+    background-color: #222;
+    color: white;
+    font-family: Arial;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    transform: translateY(-20px);
+}
+button {
+    background-color: rgb(9, 3, 133);
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 8px;
+    margin: 8px;
+    transition: 0.3s;
+} 
+#reiniciar {
+    background-color: rgb(128, 3, 3);
+    padding: 20px;
+    transform: translateY(90px);
+}
+
+#botoes {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 15px;
+}
+#resultado {
+    font-size: 24px;
+    margin-top: 20px;
+}
+button:active {
+    transform: scale(0.95);
+}
+#titulo {
+    transform: translateY(-70px);
+    font-size: 35px;
+    letter-spacing: 3px;
+    text-shadow: 2px 2px 5px black;
+    animation: aparecer 1s ease;
+}
+@keyframes aparecer {
+    from { 
+        opacity: 0;
+        transform: translateY(-100px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(-70px);
+    }
+}
+
+@keyframes resultadoAnimado {
+    from {
+     opacity: 0;
+     transform: scale(0.5);
+    }
+    to {
+     opacity: 1;
+     transform: scale(1.0);
+    }
+}
+
+.animar {
+    animation: resultadoAnimado 0.4s ease;
+}
