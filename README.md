@@ -25,4 +25,4 @@ Meu objetivo é me tornar um desenvolvedor Full Stack, construindo uma base sól
 Aqui compartilho meus exercícios e projetos práticos, registrando minha evolução como desenvolvedor.
 
 ---
-*Em constante aprendizado e evolução.*
+Em constante aprendizado e evolução.
