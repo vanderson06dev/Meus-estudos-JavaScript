@@ -18,5 +18,3 @@ O que pratiquei neste projeto?
 - "prompt()"
 - "Number()"
 - "includes()" e "split()"
-
-Este projeto faz parte da minha jornada de aprendizado em JavaScript. 🚀
